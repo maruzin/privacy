@@ -22,34 +22,46 @@
     <div class="container">
         <h1>Privacy Policy</h1>
         <p class="subtitle">MagicWeather — drone flight weather checks for Android</p>
-        <p><strong>Effective date:</strong> 16 December 2026<br><strong>App package:</strong> com.droneweather.preflight</p>
+        <p><strong>Effective date:</strong> 20 December 2026<br><strong>App package:</strong> com.droneweather.preflight</p>
 
         <h2>1. Summary</h2>
-        <p>MagicWeather has no accounts, no ads and no analytics. Your flight diary, saved places and drone profiles stay on your device. To show weather for a place, the App sends that place's coordinates to the weather services listed below. We, Plentrix Limited, do not receive or store your location or any other personal data.</p>
+        <p>MagicWeather has no accounts, no ads and no analytics. Your flight diary, saved places, drone profiles and licence details are stored on your device and are never sent to us. To show weather for a place, the App sends that place's coordinates to the weather and place-name services listed below. We, Plentrix Limited, do not receive or store your location or any other personal data.</p>
 
         <h2>2. Location</h2>
-        <p>With your permission, the App uses your device's location while you are using it, to fetch weather for where you are. It does not track your location in the background. If you turn on weather alerts, the alert check uses the last place you looked up, not a new location reading. You can refuse or withdraw location permission at any time in Android settings and search for places by name instead.</p>
+        <p>With your permission, the App uses your device's location while you are using it, to fetch weather for where you are. It does not track your location in the background. Weather alerts are on by default and work once you allow notifications. The alert check uses the last spot checked on the Home screen, not a new location reading. These checks run in the background and send that spot's coordinates to the weather services below. You can turn alerts off in the App's settings. You can refuse or withdraw location permission at any time in Android settings and search for places by name instead.</p>
 
         <h2>3. Services the App contacts</h2>
         <p>To work, the App sends requests directly from your device to these services. Each request includes your device's IP address, as any internet request does.</p>
         <ul>
-            <li><strong>Open-Meteo</strong> (api.open-meteo.com): coordinates of the place you check, to get the forecast.</li>
+            <li><strong>Open-Meteo</strong> (api.open-meteo.com): coordinates of the place you check, to get the forecast and to compare several weather models. The comparison comes from Open-Meteo too, so no other service receives your location for it.</li>
             <li><strong>US Aviation Weather Center</strong> (aviationweather.gov): an area around the place you check, to get nearby airport weather reports.</li>
             <li><strong>Met Éireann</strong> (met.ie): the national warnings list. No location is sent.</li>
+            <li><strong>NOAA Space Weather Prediction Center</strong> (services.swpc.noaa.gov): the worldwide Kp index forecast, which shows when GPS may be less reliable. No location is sent.</li>
+            <li><strong>Irish Aviation Authority</strong> (iaa.ie): the official drone zone file for the whole country, downloaded about once a week and checked on your device. No location is sent.</li>
             <li><strong>OpenStreetMap Nominatim</strong> (nominatim.openstreetmap.org): place names you search for, and the coordinates of your position to look up the nearest town name.</li>
             <li><strong>OpenStreetMap tile servers</strong> and <strong>RainViewer</strong>: map and rain radar images for the area you view on the map.</li>
+            <li><strong>Android location and address services</strong> (usually provided by Google): find your position and turn its coordinates into a place name.</li>
             <li><strong>Google Play</strong>: the in-app rating prompt is provided by Google Play under Google's privacy policy.</li>
         </ul>
         <p>These providers handle requests under their own privacy policies. We do not send them anything that identifies you by name.</p>
 
         <h2>4. Data stored on your device</h2>
-        <p>The App stores your settings, drone profiles, saved locations, flight diary entries and recently fetched weather on your device, so it works offline. This data is not uploaded to us. You can export your diary as a CSV file, and the file goes wherever you choose to send it. Uninstalling the App or clearing its storage deletes this data.</p>
+        <p>The App stores these on your device, so it works offline:</p>
+        <ul>
+            <li>your settings, drone profiles and saved locations</li>
+            <li>your flight diary, including the place and coordinates of flights you log</li>
+            <li>anything you enter under licences: operator registration, training certificate and insurance numbers, and their expiry dates. Expiry reminders are created on your device.</li>
+            <li>the last weather check and the drone zone file</li>
+        </ul>
+        <p>None of this is uploaded to us. If backup is turned on in your Android settings, Android may keep a copy of the App's data in your own Google account, so it can be restored on a new phone. We cannot see that copy. You can turn backup off in Android settings.</p>
+        <p>You can export your diary as a CSV file. It includes the coordinates and notes of your logged flights, and it goes wherever you choose to send it.</p>
+        <p>Uninstalling the App or clearing its storage deletes the data on your device. A copy in your Google account backup is managed in your Google settings.</p>
 
         <h2>5. Sharing</h2>
-        <p>Nothing is shared unless you tap Share verdict. The shared image and text show your nearest town, the verdict, the weather figures and a link to the App, never your exact coordinates.</p>
+        <p>Nothing is shared unless you tap Share verdict or export your diary. A shared verdict shows the place name (usually your nearest town), the time, the verdict, the weather figures, your drone profile name and a link to the App. If no town name is found, it says "my flying spot". Your exact coordinates are never put on a shared verdict.</p>
 
         <h2>6. Notifications</h2>
-        <p>If you allow notifications, the App can alert you when flying conditions change. Alerts are created on your device.</p>
+        <p>If you allow notifications, the App can alert you when flying conditions change or when a licence is about to expire. Alerts are created on your device.</p>
 
         <h2>7. Children</h2>
         <p>The App is intended for drone pilots and is not directed at children under 13. It does not knowingly collect personal data from anyone.</p>
